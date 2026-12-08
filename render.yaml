@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: european-matchroom
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/metadata
+    disk:
+      name: matchroom-snapshots
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: MATCHROOM_STATE
+        value: /data/live
+      - key: DATA_PROVIDER
+        value: api-football
+      - key: SYNC_SECRET
+        generateValue: true

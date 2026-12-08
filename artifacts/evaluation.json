@@ -1,0 +1,278 @@
+{
+  "training_matches": 1536,
+  "held_out_matches": 90,
+  "evaluation_season": "2026/27",
+  "held_out_from": "2026-09-08",
+  "held_out_through": "2026-11-25",
+  "classifier": {
+    "log_loss": 0.8786628326159086,
+    "brier_score": 0.5127583847457194
+  },
+  "historical_frequency_baseline": {
+    "log_loss": 0.9848473814219801,
+    "brier_score": 0.5935889915183739
+  },
+  "calibration_bins": {
+    "home": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 5,
+        "mean_probability": 0.17439817984175304,
+        "observed_frequency": 0.0
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 17,
+        "mean_probability": 0.25544886442560466,
+        "observed_frequency": 0.4117647058823529
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 14,
+        "mean_probability": 0.3615726444115257,
+        "observed_frequency": 0.2857142857142857
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 13,
+        "mean_probability": 0.4426582527531072,
+        "observed_frequency": 0.46153846153846156
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 22,
+        "mean_probability": 0.5553454962146316,
+        "observed_frequency": 0.7727272727272727
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 16,
+        "mean_probability": 0.6655983814393653,
+        "observed_frequency": 0.6875
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 3,
+        "mean_probability": 0.7320468611175796,
+        "observed_frequency": 1.0
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      }
+    ],
+    "draw": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 36,
+        "mean_probability": 0.181439809940786,
+        "observed_frequency": 0.1111111111111111
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 53,
+        "mean_probability": 0.23187109786578233,
+        "observed_frequency": 0.1320754716981132
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 1,
+        "mean_probability": 0.3055900012553144,
+        "observed_frequency": 0.0
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      }
+    ],
+    "away": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "count": 1,
+        "mean_probability": 0.08544235324753052,
+        "observed_frequency": 0.0
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "count": 22,
+        "mean_probability": 0.14399548762702755,
+        "observed_frequency": 0.18181818181818182
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "count": 18,
+        "mean_probability": 0.24091208396386735,
+        "observed_frequency": 0.05555555555555555
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "count": 18,
+        "mean_probability": 0.35275947216922887,
+        "observed_frequency": 0.4444444444444444
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "count": 16,
+        "mean_probability": 0.4476172844449144,
+        "observed_frequency": 0.375
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "count": 10,
+        "mean_probability": 0.5560252444482041,
+        "observed_frequency": 0.8
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "count": 5,
+        "mean_probability": 0.6234674123702215,
+        "observed_frequency": 0.8
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "count": 0,
+        "mean_probability": null,
+        "observed_frequency": null
+      }
+    ]
+  },
+  "independent_poisson_score_log_loss": 3.3657585131339167,
+  "evaluation_calibration_folds": [
+    {
+      "fit_through": "2014-12-10",
+      "calibrate_from": "2015-09-15",
+      "calibrate_through": "2018-12-11",
+      "fit_rows": 384,
+      "calibration_rows": 376
+    },
+    {
+      "fit_through": "2018-12-11",
+      "calibrate_from": "2018-12-12",
+      "calibrate_through": "2022-10-25",
+      "fit_rows": 760,
+      "calibration_rows": 368
+    },
+    {
+      "fit_through": "2022-10-25",
+      "calibrate_from": "2022-10-26",
+      "calibrate_through": "2026-01-28",
+      "fit_rows": 1128,
+      "calibration_rows": 408
+    }
+  ],
+  "observed_xg_sides": 0,
+  "production_matches": 1626,
+  "production_through": "2026-11-25",
+  "matches_by_season": {
+    "2011": 96,
+    "2012": 96,
+    "2013": 96,
+    "2014": 96,
+    "2015": 96,
+    "2016": 96,
+    "2017": 96,
+    "2018": 96,
+    "2019": 96,
+    "2020": 96,
+    "2021": 96,
+    "2022": 96,
+    "2023": 96,
+    "2024": 144,
+    "2025": 144,
+    "2026": 90
+  }
+}

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Match Predictor{% endblock %} · European Matchroom</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='utilities.css') }}"><link rel="stylesheet" href="{{ url_for('static',filename='ui.css') }}">
+<script defer src="/static/vendor/chart.umd.js"></script><script defer src="/static/ui.js"></script></head>
+<body><a class="skip" href="#main">Skip navigation</a><header><nav class="wrap"><a class="brand" href="/"><b aria-hidden="true">✦</b> European Matchroom</a>
+<a href="/" {% if request.path=='/' %}aria-current="page"{% endif %}>Match Predictor</a><a href="/table" {% if request.path=='/table' %}aria-current="page"{% endif %}>Swiss Table</a>
+<span class="sync-badge"><b>{{ data_meta.source }}</b><small>Last data sync <time datetime="{{ data_meta.last_data_sync }}">{{ data_meta.last_data_sync[:16]|replace('T',' ') if data_meta.last_data_sync else '—' }} UTC</time></small></span>
+<form id="jump"><input id="teamSearch" list="team-list" aria-label="Jump to club" placeholder="Find a club…" autocomplete="off" required><datalist id="team-list">{% for t in nav_teams %}<option value="{{ t.name }}" data-id="{{ t.id }}" data-crest="{{ t.crest_url }}"></option>{% endfor %}</datalist><button aria-label="Open club">↗</button></form></nav></header>
+<main id="main" class="wrap"><div class="mast"><span>Champions League <i>/</i> 2026–27</span><small>Holdout · Log loss {{ '%.4f'|format(metrics.log_loss) }} &nbsp; Brier {{ '%.4f'|format(metrics.brier_score) }}</small></div>{% block content %}{% endblock %}</main>
+</body></html>

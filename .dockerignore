@@ -1,0 +1,16 @@
+**
+!app.py
+!requirements.txt
+!gunicorn.conf.py
+!src/
+!src/**
+!templates/
+!templates/**
+!static/
+!static/**
+!deploy/
+!deploy/smoke.py
+!seasons.json
+!player_availability.json
+**/__pycache__/
+**/*.pyc

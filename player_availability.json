@@ -1,0 +1,685 @@
+{
+  "season_start": 2026,
+  "as_of": "2026-12-07",
+  "matchday": 6,
+  "source": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000/",
+  "clubs": {
+    "Viking": [
+      {
+        "player": "Bjørshol",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "D'Agostino",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Falchener",
+        "status": "out",
+        "reason": "suspended"
+      },
+      {
+        "player": "Roseth",
+        "status": "out",
+        "reason": "muscular"
+      },
+      {
+        "player": "Bjørdal",
+        "status": "doubtful",
+        "reason": "personal reasons"
+      }
+    ],
+    "Feyenoord": [
+      {
+        "player": "Bos",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Hadj Moussa",
+        "status": "out",
+        "reason": "unspecified"
+      },
+      {
+        "player": "Nieuwkoop",
+        "status": "out",
+        "reason": "unspecified"
+      },
+      {
+        "player": "St. Juste",
+        "status": "out",
+        "reason": "shin"
+      },
+      {
+        "player": "Wessels",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Vanhoutte",
+        "status": "doubtful",
+        "reason": "knock"
+      },
+      {
+        "player": "Zechiël",
+        "status": "doubtful",
+        "reason": "knee"
+      }
+    ],
+    "Villarreal": [
+      {
+        "player": "Alassane",
+        "status": "out",
+        "reason": "hamstring"
+      },
+      {
+        "player": "Renato Veiga",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Akhomach",
+        "status": "doubtful",
+        "reason": "muscular"
+      },
+      {
+        "player": "Foyth",
+        "status": "doubtful",
+        "reason": "muscular"
+      }
+    ],
+    "Sabah": [
+      {
+        "player": "McCarthy",
+        "status": "out",
+        "reason": "suspended"
+      },
+      {
+        "player": "Isaev",
+        "status": "doubtful",
+        "reason": "unspecified"
+      }
+    ],
+    "AEK Athens": [
+      {
+        "player": "Arriaga",
+        "status": "out",
+        "reason": "collarbone"
+      },
+      {
+        "player": "Koita",
+        "status": "out",
+        "reason": "suspended"
+      },
+      {
+        "player": "Varga",
+        "status": "doubtful",
+        "reason": "knee"
+      }
+    ],
+    "Galatasaray": [
+      {
+        "player": "Günay Güvenç",
+        "status": "out",
+        "reason": "unspecified"
+      },
+      {
+        "player": "Osimhen",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Rafael Leão",
+        "status": "out",
+        "reason": "hamstring"
+      }
+    ],
+    "Roma": [
+      {
+        "player": "Wesley França",
+        "status": "out",
+        "reason": "adductor"
+      },
+      {
+        "player": "Pellegrini",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Rensch",
+        "status": "out",
+        "reason": "adductor"
+      }
+    ],
+    "Sporting CP": [
+      {
+        "player": "Ioannidis",
+        "status": "out",
+        "reason": "muscular issue"
+      },
+      {
+        "player": "Nuno Santos",
+        "status": "out",
+        "reason": "knee"
+      }
+    ],
+    "Aston Villa": [
+      {
+        "player": "Mings",
+        "status": "doubtful",
+        "reason": "hamstring"
+      },
+      {
+        "player": "Ruggeri",
+        "status": "doubtful",
+        "reason": "hamstring"
+      }
+    ],
+    "Paris Saint-Germain": [
+      {
+        "player": "Doué",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Fabián Ruiz",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Kvaratskhelia",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Longoni",
+        "status": "out",
+        "reason": "thigh"
+      }
+    ],
+    "Barcelona": [
+      {
+        "player": "De Jong",
+        "status": "out",
+        "reason": "calf"
+      },
+      {
+        "player": "Espart",
+        "status": "out",
+        "reason": "ankle"
+      },
+      {
+        "player": "Pedri",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Yamal",
+        "status": "out",
+        "reason": "hamstring"
+      },
+      {
+        "player": "João Cancelo",
+        "status": "doubtful",
+        "reason": "muscular"
+      },
+      {
+        "player": "Christensen",
+        "status": "doubtful",
+        "reason": "muscular"
+      }
+    ],
+    "Manchester City": [
+      {
+        "player": "Kovačić",
+        "status": "doubtful",
+        "reason": "quad"
+      }
+    ],
+    "Bayern München": [
+      {
+        "player": "Gnabry",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Laimer",
+        "status": "out",
+        "reason": "ankle"
+      },
+      {
+        "player": "Kane",
+        "status": "out",
+        "reason": "ankle"
+      },
+      {
+        "player": "Musiala",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Neuer",
+        "status": "out",
+        "reason": "foot"
+      },
+      {
+        "player": "Saibari",
+        "status": "out",
+        "reason": "ankle"
+      },
+      {
+        "player": "Upamecano",
+        "status": "doubtful",
+        "reason": "knee"
+      },
+      {
+        "player": "Urbig",
+        "status": "doubtful",
+        "reason": "concussion"
+      }
+    ],
+    "Slavia Praha": [
+      {
+        "player": "Chaloupek",
+        "status": "out",
+        "reason": "hamstring"
+      },
+      {
+        "player": "Diakité",
+        "status": "out",
+        "reason": "unspecified"
+      },
+      {
+        "player": "Moses",
+        "status": "out",
+        "reason": "muscular"
+      },
+      {
+        "player": "Ouanda",
+        "status": "out",
+        "reason": "muscular"
+      },
+      {
+        "player": "Provod",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Šturm",
+        "status": "out",
+        "reason": "muscular"
+      }
+    ],
+    "Manchester United": [
+      {
+        "player": "Baleba",
+        "status": "out",
+        "reason": "hamstring"
+      },
+      {
+        "player": "Martínez",
+        "status": "out",
+        "reason": "unspecified"
+      },
+      {
+        "player": "Šeško",
+        "status": "out",
+        "reason": "shin"
+      },
+      {
+        "player": "Tielemans",
+        "status": "out",
+        "reason": "suspended"
+      },
+      {
+        "player": "Ugarte",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Yoro",
+        "status": "out",
+        "reason": "hamstring"
+      },
+      {
+        "player": "Mainoo",
+        "status": "doubtful",
+        "reason": "illness"
+      },
+      {
+        "player": "Maguire",
+        "status": "doubtful",
+        "reason": "unspecified"
+      },
+      {
+        "player": "Rashford",
+        "status": "doubtful",
+        "reason": "hip"
+      },
+      {
+        "player": "Shaw",
+        "status": "doubtful",
+        "reason": "leg"
+      }
+    ],
+    "Leipzig": [
+      {
+        "player": "Estève",
+        "status": "out",
+        "reason": "face"
+      },
+      {
+        "player": "Ouédraogo",
+        "status": "out",
+        "reason": "shoulder"
+      },
+      {
+        "player": "Seiwald",
+        "status": "out",
+        "reason": "calf"
+      }
+    ],
+    "Napoli": [
+      {
+        "player": "Lobotka",
+        "status": "out",
+        "reason": "ankle"
+      },
+      {
+        "player": "Meret",
+        "status": "out",
+        "reason": "back"
+      },
+      {
+        "player": "Alisson Santos",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Vergara",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "De Bruyne",
+        "status": "doubtful",
+        "reason": "muscular"
+      }
+    ],
+    "Club Brugge": [
+      {
+        "player": "Ordóñez",
+        "status": "out",
+        "reason": "foot"
+      }
+    ],
+    "Real Betis": [
+      {
+        "player": "Lo Celso",
+        "status": "out",
+        "reason": "knee"
+      }
+    ],
+    "Como": [
+      {
+        "player": "Kean",
+        "status": "out",
+        "reason": "leg"
+      },
+      {
+        "player": "Milla",
+        "status": "out",
+        "reason": "muscle"
+      }
+    ],
+    "Slovan Bratislava": [
+      {
+        "player": "Wimmer",
+        "status": "doubtful",
+        "reason": "unspecified"
+      }
+    ],
+    "Shakhtar Donetsk": [
+      {
+        "player": "Kauã Elias",
+        "status": "out",
+        "reason": "foot"
+      }
+    ],
+    "Arsenal": [
+      {
+        "player": "Saka",
+        "status": "out",
+        "reason": "quad"
+      },
+      {
+        "player": "Zubimendi",
+        "status": "out",
+        "reason": "hamstring"
+      }
+    ],
+    "Real Madrid": [
+      {
+        "player": "Raúl Asencio",
+        "status": "out",
+        "reason": "leg"
+      },
+      {
+        "player": "Rodrygo",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Konaté",
+        "status": "doubtful",
+        "reason": "calf"
+      },
+      {
+        "player": "Mbappé",
+        "status": "doubtful",
+        "reason": "muscular"
+      }
+    ],
+    "Borussia Dortmund": [
+      {
+        "player": "Inácio",
+        "status": "out",
+        "reason": "meniscus"
+      },
+      {
+        "player": "Kaba",
+        "status": "out",
+        "reason": "shoulder"
+      },
+      {
+        "player": "Reggiani",
+        "status": "out",
+        "reason": "foot"
+      },
+      {
+        "player": "Anton",
+        "status": "doubtful",
+        "reason": "illness"
+      },
+      {
+        "player": "Karetsas",
+        "status": "doubtful",
+        "reason": "ankle"
+      },
+      {
+        "player": "Ryerson",
+        "status": "doubtful",
+        "reason": "illness"
+      },
+      {
+        "player": "Svensson",
+        "status": "doubtful",
+        "reason": "hip"
+      }
+    ],
+    "Inter": [
+      {
+        "player": "Carlos Augusto",
+        "status": "out",
+        "reason": "calf"
+      },
+      {
+        "player": "Bastoni",
+        "status": "out",
+        "reason": "muscular"
+      },
+      {
+        "player": "Hakan Çalhanoğlu",
+        "status": "out",
+        "reason": "muscular"
+      }
+    ],
+    "LASK": [
+      {
+        "player": "Andrade",
+        "status": "out",
+        "reason": "ankle"
+      },
+      {
+        "player": "Jungwirth",
+        "status": "doubtful",
+        "reason": "rib"
+      }
+    ],
+    "Fenerbahçe": [
+      {
+        "player": "Asensio",
+        "status": "out",
+        "reason": "knee"
+      }
+    ],
+    "Liverpool": [
+      {
+        "player": "Bradley",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Ekitiké",
+        "status": "out",
+        "reason": "Achilles"
+      },
+      {
+        "player": "Gravenberch",
+        "status": "out",
+        "reason": "heel"
+      },
+      {
+        "player": "Leoni",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Frimpong",
+        "status": "doubtful",
+        "reason": "illness"
+      },
+      {
+        "player": "Gakpo",
+        "status": "doubtful",
+        "reason": "calf"
+      }
+    ],
+    "Porto": [
+      {
+        "player": "Giménez",
+        "status": "doubtful",
+        "reason": "ankle"
+      }
+    ],
+    "PSV Eindhoven": [
+      {
+        "player": "Mauro Júnior",
+        "status": "out",
+        "reason": "groin"
+      },
+      {
+        "player": "Mijnans",
+        "status": "out",
+        "reason": "calf"
+      },
+      {
+        "player": "Ouaissa",
+        "status": "out",
+        "reason": "knee"
+      }
+    ],
+    "Atlético de Madrid": [
+      {
+        "player": "Lookman",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Sørloth",
+        "status": "out",
+        "reason": "muscular"
+      }
+    ],
+    "Lens": [
+      {
+        "player": "Édouard",
+        "status": "out",
+        "reason": "adductor"
+      }
+    ],
+    "Bodø/Glimt": [
+      {
+        "player": "Evjen",
+        "status": "out",
+        "reason": "knee"
+      },
+      {
+        "player": "Mikkelsen",
+        "status": "out",
+        "reason": "groin"
+      },
+      {
+        "player": "Kitolano",
+        "status": "doubtful",
+        "reason": "knee"
+      }
+    ],
+    "Stuttgart": [
+      {
+        "player": "Chabot",
+        "status": "out",
+        "reason": "thigh"
+      },
+      {
+        "player": "Spalt",
+        "status": "out",
+        "reason": "hip"
+      },
+      {
+        "player": "Jeltsch",
+        "status": "doubtful",
+        "reason": "muscular"
+      },
+      {
+        "player": "Mittelstädt",
+        "status": "doubtful",
+        "reason": "muscular"
+      }
+    ],
+    "Lille": [
+      {
+        "player": "Nianzou",
+        "status": "out",
+        "reason": "muscular"
+      },
+      {
+        "player": "Tiago Santos",
+        "status": "out",
+        "reason": "knee"
+      }
+    ]
+  }
+}

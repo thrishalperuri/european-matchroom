@@ -1,0 +1,326 @@
+[
+  {
+    "club": "Paris Saint-Germain",
+    "title_probability": 0.6290209499339682,
+    "baseline_probability": 0.6281217750561837,
+    "injured_out": 4,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Bayern München",
+    "title_probability": 0.11580939000540787,
+    "baseline_probability": 0.12670895537445562,
+    "injured_out": 6,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Arsenal",
+    "title_probability": 0.07152938637296045,
+    "baseline_probability": 0.06720579256078668,
+    "injured_out": 2,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Barcelona",
+    "title_probability": 0.04091353693010747,
+    "baseline_probability": 0.04211861001709489,
+    "injured_out": 4,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Atlético de Madrid",
+    "title_probability": 0.02375811093287124,
+    "baseline_probability": 0.022322051899976606,
+    "injured_out": 2,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Real Madrid",
+    "title_probability": 0.017373032783140705,
+    "baseline_probability": 0.016827752374974334,
+    "injured_out": 2,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Inter",
+    "title_probability": 0.016130572762459317,
+    "baseline_probability": 0.015624288948362864,
+    "injured_out": 3,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Manchester City",
+    "title_probability": 0.009623186881275229,
+    "baseline_probability": 0.0086377121852596,
+    "injured_out": 0,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Como",
+    "title_probability": 0.008400455232179726,
+    "baseline_probability": 0.007892689709462691,
+    "injured_out": 2,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Liverpool",
+    "title_probability": 0.008050420021187731,
+    "baseline_probability": 0.008162278553338106,
+    "injured_out": 4,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Borussia Dortmund",
+    "title_probability": 0.006112295500258049,
+    "baseline_probability": 0.006103558076552203,
+    "injured_out": 3,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Club Brugge",
+    "title_probability": 0.004861392243644423,
+    "baseline_probability": 0.004430519024308226,
+    "injured_out": 1,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Sporting CP",
+    "title_probability": 0.004571906466678304,
+    "baseline_probability": 0.004295557576921297,
+    "injured_out": 2,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Galatasaray",
+    "title_probability": 0.004267811587908835,
+    "baseline_probability": 0.004009843713323775,
+    "injured_out": 2,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Real Betis",
+    "title_probability": 0.0031766663814329315,
+    "baseline_probability": 0.002895113196269873,
+    "injured_out": 1,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Porto",
+    "title_probability": 0.003133720816267444,
+    "baseline_probability": 0.0028128081490908325,
+    "injured_out": 0,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "PSV Eindhoven",
+    "title_probability": 0.0030671755721123762,
+    "baseline_probability": 0.002970907363288044,
+    "injured_out": 3,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Roma",
+    "title_probability": 0.0029627986824856457,
+    "baseline_probability": 0.0028698065092095815,
+    "injured_out": 3,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Aston Villa",
+    "title_probability": 0.0025090063010277538,
+    "baseline_probability": 0.0022866289309087374,
+    "injured_out": 0,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Lille",
+    "title_probability": 0.002480047059689945,
+    "baseline_probability": 0.002330140613334233,
+    "injured_out": 2,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Villarreal",
+    "title_probability": 0.0023245416630557347,
+    "baseline_probability": 0.002251582206715975,
+    "injured_out": 2,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Stuttgart",
+    "title_probability": 0.002105894040772259,
+    "baseline_probability": 0.0020397971896098195,
+    "injured_out": 2,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "LASK",
+    "title_probability": 0.002068953007950047,
+    "baseline_probability": 0.001914514683373759,
+    "injured_out": 1,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Bodø/Glimt",
+    "title_probability": 0.0019175281843228555,
+    "baseline_probability": 0.0018292711988143965,
+    "injured_out": 2,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Napoli",
+    "title_probability": 0.0017737452695916567,
+    "baseline_probability": 0.0017983910075460745,
+    "injured_out": 4,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Shakhtar Donetsk",
+    "title_probability": 0.0016046162288496759,
+    "baseline_probability": 0.0014623964437197154,
+    "injured_out": 1,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Viking",
+    "title_probability": 0.0014946666278201006,
+    "baseline_probability": 0.0014477541261824296,
+    "injured_out": 3,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Slavia Praha",
+    "title_probability": 0.0014318307016192786,
+    "baseline_probability": 0.001474004045043273,
+    "injured_out": 5,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Leipzig",
+    "title_probability": 0.0012791705630309691,
+    "baseline_probability": 0.0012390217499002637,
+    "injured_out": 3,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Manchester United",
+    "title_probability": 0.0012483514696034629,
+    "baseline_probability": 0.001285120589850637,
+    "injured_out": 4,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Feyenoord",
+    "title_probability": 0.0010969033800948492,
+    "baseline_probability": 0.0010953353751455043,
+    "injured_out": 3,
+    "injured_doubtful": 2,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "AEK Athens",
+    "title_probability": 0.0009820325469006362,
+    "baseline_probability": 0.0009087280974327434,
+    "injured_out": 1,
+    "injured_doubtful": 1,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Sabah",
+    "title_probability": 0.0008742704645818786,
+    "baseline_probability": 0.0007728789572290268,
+    "injured_out": 0,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Fenerbahçe",
+    "title_probability": 0.00086760732947025,
+    "baseline_probability": 0.0007907098596852815,
+    "injured_out": 1,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Lens",
+    "title_probability": 0.000815529933724812,
+    "baseline_probability": 0.0007432481694897954,
+    "injured_out": 1,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  },
+  {
+    "club": "Slovan Bratislava",
+    "title_probability": 0.0003624961215479437,
+    "baseline_probability": 0.00032045646715919994,
+    "injured_out": 0,
+    "injured_doubtful": 0,
+    "availability_as_of": "2026-12-07",
+    "adjustment": "injury_scenario"
+  }
+]

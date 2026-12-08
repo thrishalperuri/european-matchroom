@@ -1,0 +1,47 @@
+{
+  "seasons": [
+    {
+      "season_start": 2021,
+      "winner": "Real Madrid",
+      "pick": "Bayern München",
+      "winner_probability": 0.07233655397301288,
+      "winner_rank": 6,
+      "field": 32
+    },
+    {
+      "season_start": 2022,
+      "winner": "Manchester City",
+      "pick": "Manchester City",
+      "winner_probability": 0.1680740528942239,
+      "winner_rank": 1,
+      "field": 32
+    },
+    {
+      "season_start": 2023,
+      "winner": "Real Madrid",
+      "pick": "Real Madrid",
+      "winner_probability": 0.4236456204068975,
+      "winner_rank": 1,
+      "field": 32
+    },
+    {
+      "season_start": 2024,
+      "winner": "Paris Saint-Germain",
+      "pick": "Manchester City",
+      "winner_probability": 0.020999895497396212,
+      "winner_rank": 11,
+      "field": 36
+    },
+    {
+      "season_start": 2025,
+      "winner": "Paris Saint-Germain",
+      "pick": "Real Madrid",
+      "winner_probability": 0.17555226717148015,
+      "winner_rank": 3,
+      "field": 36
+    }
+  ],
+  "top_pick_correct": 2,
+  "mean_title_log_loss": 2.1743381098607615,
+  "equal_chance_log_loss": 3.5128491170622795
+}

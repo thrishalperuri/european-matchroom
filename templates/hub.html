@@ -1,0 +1,12 @@
+{% extends 'base.html' %}{% block content %}
+<h1>Match Predictor</h1><div class="panel fixture"><div class="flex items-center justify-between"><h2>Fixture selection</h2><span id="fixture-info" class="date"></span></div>
+<form id="picker"><div class="duel">{% for side in ['home','away'] %}{% if side=='away' %}<span class="versus">VS</span>{% endif %}
+<div class="club-choice"><img id="{{ side }}-crest" src="{{ initial[side].crest_url }}" alt=""><label for="{{ side }}">{{ side }} club</label>
+<select id="{{ side }}" name="{{ side }}_team_id">{% for t in nav_teams %}<option value="{{ t.id }}" {% if t.id==initial[side].id %}selected{% endif %}>{{ t.name }}</option>{% endfor %}</select></div>{% endfor %}</div>
+<button class="primary" type="submit">Predict match <span>↗</span></button></form>
+<div class="quick"><label for="fixtures">Upcoming fixtures</label><select id="fixtures"><option value="">Choose a fixture…</option>{% for m in fixtures %}<option value="{{ m.home_team_id }},{{ m.away_team_id }}">MD {{ m.matchday }} · {{ (nav_teams|selectattr('id','equalto',m.home_team_id)|first).name }} vs {{ (nav_teams|selectattr('id','equalto',m.away_team_id)|first).name }}</option>{% endfor %}</select>
+{% for day, matches in fixtures|groupby('matchday') %}{% set m=matches[0] %}<button type="button" data-match="{{ m.home_team_id }},{{ m.away_team_id }}">MD {{ day }} · {{ (nav_teams|selectattr('id','equalto',m.home_team_id)|first).name }} vs {{ (nav_teams|selectattr('id','equalto',m.away_team_id)|first).name }}</button>{% endfor %}</div></div>
+<p id="status" role="status"></p><div id="forecast-output"><div class="split"><section class="panel"><h2>Match probabilities</h2><div id="probabilities" class="prob-numbers"></div><div id="prob-bar" class="prob-bar"></div></section>
+<section class="panel"><h2>Top 5 scorelines</h2><div id="scores"></div></section></div>
+<section class="panel"><h2>Tale of the Tape</h2><table><thead><tr><th>Pre-match feature</th><th id="th-home">Home</th><th id="th-away">Away</th></tr></thead><tbody id="tape"></tbody></table><p class="note" id="model-note"></p></section>
+</div><script type="application/json" id="initial">{{ initial|tojson }}</script>{% endblock %}

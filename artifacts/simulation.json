@@ -1,0 +1,659 @@
+{
+  "season": "2026/27",
+  "iterations": 5000,
+  "seed": null,
+  "completed_matches": 90,
+  "remaining_matches": 54,
+  "model_trained_through": "2026-11-25",
+  "clubs": [
+    {
+      "team_id": 50051,
+      "name": "Real Madrid",
+      "current": {
+        "played": 5,
+        "points": 15,
+        "goal_difference": 10,
+        "goals_scored": 18,
+        "away_goals": 7,
+        "wins": 5,
+        "away_wins": 2
+      },
+      "projected_mean_points": 20.1802,
+      "projected_mean_goal_difference": 11.9512,
+      "direct_r16_pct": 98.72,
+      "knockout_playoff_pct": 1.28,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 52747,
+      "name": "Paris Saint-Germain",
+      "current": {
+        "played": 5,
+        "points": 13,
+        "goal_difference": 15,
+        "goals_scored": 22,
+        "away_goals": 10,
+        "wins": 4,
+        "away_wins": 2
+      },
+      "projected_mean_points": 18.2738,
+      "projected_mean_goal_difference": 17.0316,
+      "direct_r16_pct": 92.92,
+      "knockout_playoff_pct": 7.08,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 7889,
+      "name": "Liverpool",
+      "current": {
+        "played": 5,
+        "points": 12,
+        "goal_difference": 7,
+        "goals_scored": 17,
+        "away_goals": 11,
+        "wins": 4,
+        "away_wins": 2
+      },
+      "projected_mean_points": 18.1264,
+      "projected_mean_goal_difference": 10.7582,
+      "direct_r16_pct": 91.18,
+      "knockout_playoff_pct": 8.82,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 50080,
+      "name": "Barcelona",
+      "current": {
+        "played": 5,
+        "points": 12,
+        "goal_difference": 11,
+        "goals_scored": 18,
+        "away_goals": 10,
+        "wins": 4,
+        "away_wins": 2
+      },
+      "projected_mean_points": 17.8732,
+      "projected_mean_goal_difference": 13.6482,
+      "direct_r16_pct": 88.38000000000001,
+      "knockout_playoff_pct": 11.62,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 52280,
+      "name": "Arsenal",
+      "current": {
+        "played": 5,
+        "points": 11,
+        "goal_difference": 5,
+        "goals_scored": 9,
+        "away_goals": 5,
+        "wins": 3,
+        "away_wins": 2
+      },
+      "projected_mean_points": 16.8858,
+      "projected_mean_goal_difference": 7.9944,
+      "direct_r16_pct": 73.32,
+      "knockout_playoff_pct": 26.68,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 52265,
+      "name": "Real Betis",
+      "current": {
+        "played": 5,
+        "points": 12,
+        "goal_difference": 4,
+        "goals_scored": 10,
+        "away_goals": 6,
+        "wins": 4,
+        "away_wins": 2
+      },
+      "projected_mean_points": 15.4212,
+      "projected_mean_goal_difference": 2.5628,
+      "direct_r16_pct": 42.84,
+      "knockout_playoff_pct": 57.16,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 79946,
+      "name": "Como",
+      "current": {
+        "played": 5,
+        "points": 12,
+        "goal_difference": 14,
+        "goals_scored": 20,
+        "away_goals": 11,
+        "wins": 4,
+        "away_wins": 1
+      },
+      "projected_mean_points": 15.103,
+      "projected_mean_goal_difference": 12.0942,
+      "direct_r16_pct": 53.580000000000005,
+      "knockout_playoff_pct": 46.42,
+      "eliminated_pct": 0.0
+    },
+    {
+      "team_id": 52758,
+      "name": "Borussia Dortmund",
+      "current": {
+        "played": 5,
+        "points": 10,
+        "goal_difference": 2,
+        "goals_scored": 8,
+        "away_goals": 3,
+        "wins": 3,
+        "away_wins": 1
+      },
+      "projected_mean_points": 14.9152,
+      "projected_mean_goal_difference": 3.127,
+      "direct_r16_pct": 41.28,
+      "knockout_playoff_pct": 58.440000000000005,
+      "eliminated_pct": 0.27999999999999997
+    },
+    {
+      "team_id": 52919,
+      "name": "Manchester City",
+      "current": {
+        "played": 5,
+        "points": 10,
+        "goal_difference": 5,
+        "goals_scored": 14,
+        "away_goals": 5,
+        "wins": 3,
+        "away_wins": 2
+      },
+      "projected_mean_points": 14.8762,
+      "projected_mean_goal_difference": 6.1906,
+      "direct_r16_pct": 46.32,
+      "knockout_playoff_pct": 53.64,
+      "eliminated_pct": 0.04
+    },
+    {
+      "team_id": 50037,
+      "name": "Bayern München",
+      "current": {
+        "played": 5,
+        "points": 8,
+        "goal_difference": 6,
+        "goals_scored": 13,
+        "away_goals": 6,
+        "wins": 2,
+        "away_wins": 1
+      },
+      "projected_mean_points": 14.1164,
+      "projected_mean_goal_difference": 9.6268,
+      "direct_r16_pct": 34.18,
+      "knockout_playoff_pct": 64.52,
+      "eliminated_pct": 1.3
+    },
+    {
+      "team_id": 52683,
+      "name": "Aston Villa",
+      "current": {
+        "played": 5,
+        "points": 9,
+        "goal_difference": 5,
+        "goals_scored": 12,
+        "away_goals": 3,
+        "wins": 3,
+        "away_wins": 1
+      },
+      "projected_mean_points": 14.034,
+      "projected_mean_goal_difference": 6.0512,
+      "direct_r16_pct": 31.480000000000004,
+      "knockout_playoff_pct": 67.52,
+      "eliminated_pct": 1.0
+    },
+    {
+      "team_id": 50138,
+      "name": "Inter",
+      "current": {
+        "played": 5,
+        "points": 9,
+        "goal_difference": 4,
+        "goals_scored": 10,
+        "away_goals": 4,
+        "wins": 3,
+        "away_wins": 1
+      },
+      "projected_mean_points": 13.8628,
+      "projected_mean_goal_difference": 5.3062,
+      "direct_r16_pct": 27.54,
+      "knockout_playoff_pct": 71.16,
+      "eliminated_pct": 1.3
+    },
+    {
+      "team_id": 50043,
+      "name": "Club Brugge",
+      "current": {
+        "played": 5,
+        "points": 9,
+        "goal_difference": 1,
+        "goals_scored": 11,
+        "away_goals": 6,
+        "wins": 3,
+        "away_wins": 2
+      },
+      "projected_mean_points": 13.5024,
+      "projected_mean_goal_difference": 1.6432,
+      "direct_r16_pct": 18.62,
+      "knockout_playoff_pct": 77.98,
+      "eliminated_pct": 3.4000000000000004
+    },
+    {
+      "team_id": 50067,
+      "name": "Galatasaray",
+      "current": {
+        "played": 5,
+        "points": 9,
+        "goal_difference": 0,
+        "goals_scored": 9,
+        "away_goals": 5,
+        "wins": 3,
+        "away_wins": 1
+      },
+      "projected_mean_points": 13.242,
+      "projected_mean_goal_difference": -0.2546,
+      "direct_r16_pct": 10.66,
+      "knockout_playoff_pct": 84.96000000000001,
+      "eliminated_pct": 4.38
+    },
+    {
+      "team_id": 50149,
+      "name": "Sporting CP",
+      "current": {
+        "played": 5,
+        "points": 10,
+        "goal_difference": 4,
+        "goals_scored": 10,
+        "away_goals": 3,
+        "wins": 3,
+        "away_wins": 2
+      },
+      "projected_mean_points": 13.2002,
+      "projected_mean_goal_difference": 2.538,
+      "direct_r16_pct": 18.52,
+      "knockout_playoff_pct": 80.42,
+      "eliminated_pct": 1.06
+    },
+    {
+      "team_id": 50124,
+      "name": "Atlético de Madrid",
+      "current": {
+        "played": 5,
+        "points": 7,
+        "goal_difference": 1,
+        "goals_scored": 6,
+        "away_goals": 2,
+        "wins": 2,
+        "away_wins": 0
+      },
+      "projected_mean_points": 12.5532,
+      "projected_mean_goal_difference": 2.9712,
+      "direct_r16_pct": 12.64,
+      "knockout_playoff_pct": 80.5,
+      "eliminated_pct": 6.859999999999999
+    },
+    {
+      "team_id": 52692,
+      "name": "Fenerbahçe",
+      "current": {
+        "played": 5,
+        "points": 8,
+        "goal_difference": -4,
+        "goals_scored": 7,
+        "away_goals": 1,
+        "wins": 2,
+        "away_wins": 1
+      },
+      "projected_mean_points": 11.8676,
+      "projected_mean_goal_difference": -4.34,
+      "direct_r16_pct": 3.1,
+      "knockout_playoff_pct": 80.76,
+      "eliminated_pct": 16.14
+    },
+    {
+      "team_id": 52682,
+      "name": "Manchester United",
+      "current": {
+        "played": 5,
+        "points": 7,
+        "goal_difference": 0,
+        "goals_scored": 10,
+        "away_goals": 3,
+        "wins": 2,
+        "away_wins": 0
+      },
+      "projected_mean_points": 11.6168,
+      "projected_mean_goal_difference": 0.6038,
+      "direct_r16_pct": 6.18,
+      "knockout_playoff_pct": 79.24,
+      "eliminated_pct": 14.580000000000002
+    },
+    {
+      "team_id": 59333,
+      "name": "Bodø/Glimt",
+      "current": {
+        "played": 5,
+        "points": 7,
+        "goal_difference": -4,
+        "goals_scored": 5,
+        "away_goals": 3,
+        "wins": 2,
+        "away_wins": 0
+      },
+      "projected_mean_points": 11.0194,
+      "projected_mean_goal_difference": -4.1682,
+      "direct_r16_pct": 2.86,
+      "knockout_playoff_pct": 69.86,
+      "eliminated_pct": 27.279999999999998
+    },
+    {
+      "team_id": 50107,
+      "name": "Stuttgart",
+      "current": {
+        "played": 5,
+        "points": 7,
+        "goal_difference": 1,
+        "goals_scored": 7,
+        "away_goals": 3,
+        "wins": 2,
+        "away_wins": 1
+      },
+      "projected_mean_points": 10.9078,
+      "projected_mean_goal_difference": 0.6824,
+      "direct_r16_pct": 3.38,
+      "knockout_playoff_pct": 74.14,
+      "eliminated_pct": 22.48
+    },
+    {
+      "team_id": 2603790,
+      "name": "Leipzig",
+      "current": {
+        "played": 5,
+        "points": 6,
+        "goal_difference": -4,
+        "goals_scored": 8,
+        "away_goals": 2,
+        "wins": 2,
+        "away_wins": 0
+      },
+      "projected_mean_points": 10.5664,
+      "projected_mean_goal_difference": -3.456,
+      "direct_r16_pct": 0.54,
+      "knockout_playoff_pct": 67.52,
+      "eliminated_pct": 31.94
+    },
+    {
+      "team_id": 50064,
+      "name": "Porto",
+      "current": {
+        "played": 5,
+        "points": 6,
+        "goal_difference": 0,
+        "goals_scored": 7,
+        "away_goals": 3,
+        "wins": 2,
+        "away_wins": 1
+      },
+      "projected_mean_points": 10.3598,
+      "projected_mean_goal_difference": 0.3142,
+      "direct_r16_pct": 0.74,
+      "knockout_playoff_pct": 70.86,
+      "eliminated_pct": 28.4
+    },
+    {
+      "team_id": 50137,
+      "name": "Roma",
+      "current": {
+        "played": 5,
+        "points": 5,
+        "goal_difference": 2,
+        "goals_scored": 12,
+        "away_goals": 5,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 10.2588,
+      "projected_mean_goal_difference": 3.5342,
+      "direct_r16_pct": 0.52,
+      "knockout_playoff_pct": 69.88,
+      "eliminated_pct": 29.599999999999998
+    },
+    {
+      "team_id": 70691,
+      "name": "Villarreal",
+      "current": {
+        "played": 5,
+        "points": 6,
+        "goal_difference": -5,
+        "goals_scored": 9,
+        "away_goals": 6,
+        "wins": 2,
+        "away_wins": 1
+      },
+      "projected_mean_points": 9.5818,
+      "projected_mean_goal_difference": -5.9702,
+      "direct_r16_pct": 0.16,
+      "knockout_playoff_pct": 45.82,
+      "eliminated_pct": 54.02
+    },
+    {
+      "team_id": 63405,
+      "name": "LASK",
+      "current": {
+        "played": 5,
+        "points": 6,
+        "goal_difference": 0,
+        "goals_scored": 10,
+        "away_goals": 3,
+        "wins": 2,
+        "away_wins": 1
+      },
+      "projected_mean_points": 9.5224,
+      "projected_mean_goal_difference": -1.4656,
+      "direct_r16_pct": 0.33999999999999997,
+      "knockout_playoff_pct": 55.48,
+      "eliminated_pct": 44.18
+    },
+    {
+      "team_id": 50136,
+      "name": "Napoli",
+      "current": {
+        "played": 5,
+        "points": 4,
+        "goal_difference": -5,
+        "goals_scored": 8,
+        "away_goals": 4,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 8.8326,
+      "projected_mean_goal_difference": -3.8864,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 43.28,
+      "eliminated_pct": 56.720000000000006
+    },
+    {
+      "team_id": 75797,
+      "name": "Lille",
+      "current": {
+        "played": 5,
+        "points": 4,
+        "goal_difference": -5,
+        "goals_scored": 6,
+        "away_goals": 0,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 8.7438,
+      "projected_mean_goal_difference": -3.9874,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 40.68,
+      "eliminated_pct": 59.31999999999999
+    },
+    {
+      "team_id": 52319,
+      "name": "Viking",
+      "current": {
+        "played": 5,
+        "points": 4,
+        "goal_difference": -3,
+        "goals_scored": 9,
+        "away_goals": 2,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 8.5636,
+      "projected_mean_goal_difference": -2.3866,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 42.9,
+      "eliminated_pct": 57.099999999999994
+    },
+    {
+      "team_id": 50062,
+      "name": "PSV Eindhoven",
+      "current": {
+        "played": 5,
+        "points": 4,
+        "goal_difference": -5,
+        "goals_scored": 4,
+        "away_goals": 2,
+        "wins": 1,
+        "away_wins": 1
+      },
+      "projected_mean_points": 7.5108,
+      "projected_mean_goal_difference": -6.0192,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 22.3,
+      "eliminated_pct": 77.7
+    },
+    {
+      "team_id": 52707,
+      "name": "Shakhtar Donetsk",
+      "current": {
+        "played": 5,
+        "points": 4,
+        "goal_difference": -1,
+        "goals_scored": 4,
+        "away_goals": 1,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 7.4908,
+      "projected_mean_goal_difference": -2.2658,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 25.779999999999998,
+      "eliminated_pct": 74.22
+    },
+    {
+      "team_id": 52749,
+      "name": "Feyenoord",
+      "current": {
+        "played": 5,
+        "points": 3,
+        "goal_difference": -8,
+        "goals_scored": 4,
+        "away_goals": 1,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 5.8462,
+      "projected_mean_goal_difference": -9.987,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 5.56,
+      "eliminated_pct": 94.44
+    },
+    {
+      "team_id": 50129,
+      "name": "AEK Athens",
+      "current": {
+        "played": 5,
+        "points": 3,
+        "goal_difference": -7,
+        "goals_scored": 5,
+        "away_goals": 2,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 5.4466,
+      "projected_mean_goal_difference": -9.6606,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 3.16,
+      "eliminated_pct": 96.84
+    },
+    {
+      "team_id": 2609356,
+      "name": "Sabah",
+      "current": {
+        "played": 5,
+        "points": 3,
+        "goal_difference": -9,
+        "goals_scored": 5,
+        "away_goals": 1,
+        "wins": 1,
+        "away_wins": 0
+      },
+      "projected_mean_points": 5.3428,
+      "projected_mean_goal_difference": -12.1934,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 2.82,
+      "eliminated_pct": 97.18
+    },
+    {
+      "team_id": 52277,
+      "name": "Lens",
+      "current": {
+        "played": 5,
+        "points": 3,
+        "goal_difference": -14,
+        "goals_scored": 5,
+        "away_goals": 4,
+        "wins": 1,
+        "away_wins": 1
+      },
+      "projected_mean_points": 5.209,
+      "projected_mean_goal_difference": -17.9396,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 1.4000000000000001,
+      "eliminated_pct": 98.6
+    },
+    {
+      "team_id": 52498,
+      "name": "Slavia Praha",
+      "current": {
+        "played": 5,
+        "points": 1,
+        "goal_difference": -5,
+        "goals_scored": 5,
+        "away_goals": 2,
+        "wins": 0,
+        "away_wins": 0
+      },
+      "projected_mean_points": 2.842,
+      "projected_mean_goal_difference": -9.191,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 0.33999999999999997,
+      "eliminated_pct": 99.66000000000001
+    },
+    {
+      "team_id": 52797,
+      "name": "Slovan Bratislava",
+      "current": {
+        "played": 5,
+        "points": 0,
+        "goal_difference": -18,
+        "goals_scored": 1,
+        "away_goals": 1,
+        "wins": 0,
+        "away_wins": 0
+      },
+      "projected_mean_points": 2.175,
+      "projected_mean_goal_difference": -21.4578,
+      "direct_r16_pct": 0.0,
+      "knockout_playoff_pct": 0.02,
+      "eliminated_pct": 99.98
+    }
+  ],
+  "generated_at": "2026-12-08T17:22:02.513492+00:00"
+}
